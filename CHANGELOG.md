@@ -4,6 +4,7 @@ Versions follow [Semantic Versioning](https://semver.org).
 
 ## Unreleased
 
+- MMIS is now released under the MIT license.
 - The test suite runs on GitHub Actions.
 - The README has screenshots and download instructions.
 

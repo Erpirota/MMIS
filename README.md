@@ -276,3 +276,7 @@ MMIS provides a simple, direct analyzer extension point in `src/mmis/analysis/en
 - No backup deletion from the UI: Backup files must be removed manually from the filesystem.
 - No storage of original raw crash logs: Only structured diagnoses and evidence lines are retained.
 - No dynamic plugin system: Analyzers are configured directly via Python functions.
+
+## License
+
+[MIT](LICENSE). Icons and bundled components have their own licenses: see [third-party notices](THIRD_PARTY_NOTICES.md).
