@@ -1,6 +1,29 @@
 # Minecraft Mod Intelligence Studio (MMIS)
 
-Offline desktop application and command-line tool to scan, diagnose, analyze, and manage Minecraft modpacks locally without network access.
+[![Tests](https://github.com/Erpirota/MMIS/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Erpirota/MMIS/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/Erpirota/MMIS)](https://github.com/Erpirota/MMIS/releases)
+
+**Find out why your Minecraft modpack is broken.** MMIS scans the pack, shows conflicts and missing dependencies, and reads crash logs. Everything stays on your computer.
+
+![MMIS: diagnosed issues, mod details, a crash log and the comparison of two scans](docs/images/demo.gif)
+
+## Download
+
+1. Download `MMIS-0.1.0-Windows-x64.zip` from the [latest release](https://github.com/Erpirota/MMIS/releases/latest).
+2. Extract the whole folder.
+3. Run `MMIS.exe`. You do not need Python.
+
+The release page lists the SHA-256 of the file. Changes are in the [changelog](CHANGELOG.md).
+
+## Screenshots
+
+| Issues, with evidence | Mods and dependencies |
+|---|---|
+| ![Issues page](docs/images/issues.png) | ![Mods page](docs/images/mods.png) |
+| **Crash logs** | **Comparison of two scans** |
+| ![Crash Logs page](docs/images/crash-logs.png) | ![Compare page](docs/images/compare.png) |
+
+The screenshots use a synthetic demo modpack.
 
 ## What MMIS Is
 
